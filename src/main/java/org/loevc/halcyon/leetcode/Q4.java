@@ -2,6 +2,9 @@ package org.loevc.halcyon.leetcode;
 
 public class Q4 {
 
+    /**
+     * 这个做法复杂度肯定不对啊
+     */
     class Solution {
         public double findMedianSortedArrays(int[] nums1, int[] nums2) {
             int[] res = combine(nums1, nums2);
